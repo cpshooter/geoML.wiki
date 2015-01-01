@@ -1,0 +1,10 @@
+In machine learning, the problem of unsupervised learning is that of trying to find hidden structure in unlabeled data. Since the examples given to the learner are unlabeled, there is no error or reward signal to evaluate a potential solution. This distinguishes unsupervised learning from supervised learning and reinforcement learning.
+
+Unsupervised learning is closely related to the problem of density estimation in statistics. However unsupervised learning also encompasses many other techniques that seek to summarize and explain key features of the data. Many methods employed in unsupervised learning are based on data mining methods used to preprocess data.
+
+Approaches to unsupervised learning include:
+
+* clustering (e.g., k-means, mixture models, hierarchical clustering), 
+* hidden Markov models,
+* blind signal separation using feature extraction techniques for dimensionality reduction, e.g.: principal component analysis, independent component analysis, non-negative matrix factorization, singular value decomposition.
+
