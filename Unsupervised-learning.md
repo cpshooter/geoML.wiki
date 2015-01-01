@@ -8,6 +8,5 @@ Approaches to unsupervised learning include:
 * hidden Markov models,
 * blind signal separation using feature extraction techniques for dimensionality reduction, e.g.: principal component analysis, independent component analysis, non-negative matrix factorization, singular value decomposition.
 
-****Scikit-Learn
+**Scikit-Learn**
 unsupervised learning, in which the training data consists of a set of input vectors x without any corresponding target values. The goal in such problems may be to discover groups of similar examples within the data, where it is called clustering, or to determine the distribution of data within the input space, known as density estimation, or to project the data from a high-dimensional space down to two or three dimensions for the purpose of visualization 
-
