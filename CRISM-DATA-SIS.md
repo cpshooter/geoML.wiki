@@ -16,3 +16,11 @@ CRISM Objectives:
 1. Find new targets of interest: aqueous deposits, crustal composition
 1. Separate the surface and atmosphere Provide information on spatial/seasonal variations in aerosols, H2O, CO2, and ices
 1. Measure surface targets with high spatial and spectral resolutions and high signal-to-noise ratio (SNR)
+
+* Targeted (hyperspectral): Tracking as shown, once per target
+* Atmospheric (hyperspectral): Tracking as shown but only center of target measured / Nadir-pointed / Limb scans 
+* Mapping (selected wavelengths): Nadir-pointed
+* Radiometric Calibration
+* Bias Calibration
+* Flat-Field Calibration
+
