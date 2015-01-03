@@ -1,0 +1,2 @@
+George Miller in 1956 proposed that the number of items that people are capable of retaining within their short term memory was 7+-2 (the magical number 7+-2) 
+Miller, G.A. (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. The Psychological Review 63(2), 81-97.
