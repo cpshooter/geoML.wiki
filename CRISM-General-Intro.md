@@ -15,3 +15,5 @@ Targeted (hyperspectral) ~ 6500 per Mars year
 * Half resolution short (HRS) Spatial pixels 2x binned for target - 36 m/pixel @300 km, 10x binned for EPF; same swath length as above
 * Half resolution long (HRL) Spatial pixels 2x binned for target - 36 m/pixel @300 km, 10x binned for EPF; twice swath length as above
 
+The hyperspectral survey is an augmentation of the multispectral survey, with the increased density of wavelength sampling providing capability to separate subtly different spectral signatures and to provide improved capability to detect and map carbonate absorptions. It is intended to map regions rich in mineral diversity where contiguous coverage by targeted observations is impractical over the lifetime of MRO. As with multispectral survey, the basic
+configuration is a repeating sequence of alternating Mars-viewing and background measurement macros. The data are always taken in 12-bit format. Scene data and accompanying background calibrations are taken in 10x pixel binning mode at 15 Hz frame rate, yielding 200-m effective pixels.
