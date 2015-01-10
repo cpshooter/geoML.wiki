@@ -10,7 +10,7 @@ survey mode data to characterize composition at the global scale and to search f
 observe in the targeted mode, and to use the summary products derived from the targeted observations as tools for
 initial assessment in analysis.
 
-Targeted (hyperspectral)
+Targeted (hyperspectral) ~ 6500 per Mars year
 * Full resolution (FRT) Spatial pixels unbinned for target - 18 m/pixel @300 km, 10x binned for EPF
 * Half resolution short (HRS) Spatial pixels 2x binned for target - 36 m/pixel @300 km, 10x binned for EPF; same swath length as above
 * Half resolution long (HRL) Spatial pixels 2x binned for target - 36 m/pixel @300 km, 10x binned for EPF; twice swath length as above
