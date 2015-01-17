@@ -1,22 +1,25 @@
 Product Naming Scheme - EDR, DDR, and TRDR:
+
 The file naming convention for EDR, DDR, and TRDR products is as follows.
-(ClassType)(ObsID)_(Counter)_ (Activity)(SensorID)_(Filetype)(version).(Ext)
-where:
+
+(ClassType)(ObsID)_(Counter)_ (Activity)(SensorID)_(Filetype)(version).(Ext) where:
+
  Class Type =
- FRT (Full Resolution Targeted Observation)
- HRL (Half Resolution Long Targeted Observation)
- HRS (Half Resolution Short Targeted Observation)
- ASE (Atmospheric Survey EPF)
- MSS (Multispectral Survey, lossy compressed)
- MSP (Multispectral Survey, losslessly compressed)
- MSW (Multispectral Window)
- CAL (Radiometric Calibration)
- FFC (Flat Field Calibration)
- ICL (Calibration source intercalibration)
- STO (Star Observation)
- FUN (Functional test)
- UNK (no valid EDRs within observation that indicate class type)
- ObsID = nnnnnnnn, - Observation ID, unique for the whole CRISM mission, expressed as a hexadecimal number
+ * FRT (Full Resolution Targeted Observation)
+ * HRL (Half Resolution Long Targeted Observation)
+ * HRS (Half Resolution Short Targeted Observation)
+ * ASE (Atmospheric Survey EPF)
+ * MSS (Multispectral Survey, lossy compressed)
+ * MSP (Multispectral Survey, losslessly compressed)
+ * MSW (Multispectral Window)
+ * CAL (Radiometric Calibration)
+ * FFC (Flat Field Calibration)
+ * ICL (Calibration source intercalibration)
+ * STO (Star Observation)
+ * FUN (Functional test)
+ * UNK (no valid EDRs within observation that indicate class type)
+ 
+ObsID = nnnnnnnn, - Observation ID, unique for the whole CRISM mission, expressed as a hexadecimal number
  Counter= nn, a monotonically increasing ordinal counter of EDRs from one Observation ID, expressed as a hexadecimal number
  Activity = for an EDR, type of observation, e.g.
  BI### – Bias measurements / Macro#
